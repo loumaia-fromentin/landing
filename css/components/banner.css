@@ -1,0 +1,38 @@
+.banner {
+  position: relative;
+  color: white;
+  padding: 150px 0px;
+  overflow: hidden;
+}
+
+.banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image: url("../../images/background.webp");
+  background-size: cover;
+  background-position: center 45%;
+  height: 70vh;
+
+  filter: grayscale(100%);
+  z-index: 0;
+}
+
+/* Pour que le contenu passe au-dessus */
+.banner * {
+  position: relative;
+  z-index: 1;
+}
+
+.banner h1 {
+	font-size: 50px;
+}
+
+.banner h2 {
+	font-size: 30px;
+	font-weight: lighter;
+	opacity: 0.8;
+	margin-bottom: 30px;
+}
+

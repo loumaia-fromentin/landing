@@ -1,0 +1,32 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap");
+
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+@import url("components/cards.css");
+
+
+body {
+  font-family: "Google Sans Flex", sans-serif;
+  font-weight: 400;
+  margin: 0px;
+
+}
+
+p {
+  font-weight: 300;
+}
+
+h2,h3 {
+  font-weight: 500;
+}
+
+h1 {
+  font-family: "Anton", sans-serif;
+}
+
+a{
+	text-decoration: none;
+}
